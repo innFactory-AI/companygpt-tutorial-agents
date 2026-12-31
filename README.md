@@ -8,6 +8,7 @@ Die Agenten, die in den Videos und Tutorials auf [docs.company-gpt.com](https://
 | Muster: Office-Assistent | [de-office-assistant](agents/de-office-assistant.md) | companyFILES | [Dokumente erstellen](https://docs.company-gpt.com/de/company-gpt/addons/companyfiles/dokumente-erstellen/) |
 | Muster: Folien-Assistent | [de-slide-assistant](agents/de-slide-assistant.md) | companyFILES, eine Vorlage `muster-folienmaster` | [Marketing-Bibliothek](https://docs.company-gpt.com/de/company-gpt/addons/companyfiles/marketing-bibliothek/) |
 | Muster: Reise-Assistent | [de-travel-assistant](agents/de-travel-assistant.md) | companyRAG, eine eigene Sammlung | [companyRAG in companyGPT](https://docs.company-gpt.com/de/company-gpt/addons/companyrag/in-companygpt/) |
+| Muster: Datei-Assistent | [de-file-assistant](agents/de-file-assistant.md) | die Dateisuche | [Projekte](https://docs.company-gpt.com/de/company-gpt/projekte/) |
 | Muster: Assistent | [de-project-assistant](agents/de-project-assistant.md) | den Skill `de-create-skill` aus der [companygpt-library](https://github.com/innFactory-AI/companygpt-library) | [Vom Chat zum Skill](https://docs.company-gpt.com/de/tutorials/chat/vom-chat-zum-skill/) |
 
 Nennt ein Tutorial keinen besonderen Agenten, nutzt es den Standard-Agenten. Einen vergleichbaren finden Sie in der [companygpt-library](https://github.com/innFactory-AI/companygpt-library/blob/main/agents/de-companygpt.md).
@@ -16,7 +17,7 @@ Nennt ein Tutorial keinen besonderen Agenten, nutzt es den Standard-Agenten. Ein
 
 **Für alle, als Administrator:** In companyADMIN unter [Bibliotheks-Sync](https://docs.company-gpt.com/de/company-gpt/addons/companyadmin/library-sync/) das Repository `innFactory-AI/companygpt-tutorial-agents` hinzufügen, Branch `main`, Struktur: Typ **Agent**, Pfad `agents`. Ein Token ist nicht nötig. Brauchen Sie nur einzelne Agenten, nehmen Sie die anderen in der Vorschau heraus.
 
-**Nur für sich:** In companyGPT einen Agenten erstellen, Name und Beschreibung übernehmen, den Text unter dem zweiten `---` als Anweisungen einfügen und unter Tools den genannten MCP-Server hinzufügen.
+**Nur für sich:** In companyGPT einen Agenten erstellen, Name und Beschreibung übernehmen, den Text unter dem zweiten `---` als Anweisungen einfügen und unter Tools den genannten MCP-Server hinzufügen oder die Dateisuche einschalten.
 
 **Danach anpassen:**
 
@@ -34,6 +35,7 @@ The agents shown in the videos and tutorials on [docs.company-gpt.com](https://d
 | Sample: Office assistant | [en-office-assistant](agents/en-office-assistant.md) | companyFILES | [Create documents](https://docs.company-gpt.com/en/company-gpt/addons/companyfiles/dokumente-erstellen/) |
 | Sample: Slide assistant | [en-slide-assistant](agents/en-slide-assistant.md) | companyFILES, a template `sample-slide-master` | [Marketing library](https://docs.company-gpt.com/en/company-gpt/addons/companyfiles/marketing-bibliothek/) |
 | Sample: Travel assistant | [en-travel-assistant](agents/en-travel-assistant.md) | companyRAG, a collection of your own | [companyRAG in companyGPT](https://docs.company-gpt.com/en/company-gpt/addons/companyrag/in-companygpt/) |
+| Sample: File assistant | [en-file-assistant](agents/en-file-assistant.md) | file search | [Projects](https://docs.company-gpt.com/en/company-gpt/projekte/) |
 | Sample: Assistant | [en-project-assistant](agents/en-project-assistant.md) | the skill `en-create-skill` from the [companygpt-library](https://github.com/innFactory-AI/companygpt-library) | [From chat to skill](https://docs.company-gpt.com/en/tutorials/chat/vom-chat-zum-skill/) |
 
 If a tutorial names no special agent, it uses the default agent. You can find a comparable one in the [companygpt-library](https://github.com/innFactory-AI/companygpt-library/blob/main/agents/en-companygpt.md).
@@ -42,7 +44,7 @@ If a tutorial names no special agent, it uses the default agent. You can find a 
 
 **For everyone, as an administrator:** in companyADMIN, open [Library Sync](https://docs.company-gpt.com/en/company-gpt/addons/companyadmin/library-sync/) and add the repository `innFactory-AI/companygpt-tutorial-agents`, branch `main`, structure: type **Agent**, path `agents`. No token is needed. If you only need some of the agents, remove the others in the preview.
 
-**Just for yourself:** create an agent in companyGPT, copy the name and description, paste the text below the second `---` as the instructions and add the MCP server listed above under Tools.
+**Just for yourself:** create an agent in companyGPT, copy the name and description, paste the text below the second `---` as the instructions and add the MCP server listed above under Tools, or switch on file search.
 
 **Then adjust:**
 
