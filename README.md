@@ -4,7 +4,7 @@ Die Agenten, die in den Videos und Tutorials auf [docs.company-gpt.com](https://
 
 | Agent | Datei | Braucht | Zu sehen in |
 |---|---|---|---|
-| Muster: M365-Assistent | [de-m365-assistant](agents/de-m365-assistant.md) | companyM365 | [E-Mails zusammenfassen](https://docs.company-gpt.com/de/tutorials/microsoft-365/postfach-im-chat/), [Angebot prüfen](https://docs.company-gpt.com/de/tutorials/microsoft-365/angebot-pruefen/), [Termin vorbereiten](https://docs.company-gpt.com/de/tutorials/microsoft-365/termin-vorbereiten/) |
+| Muster: M365-Assistent | [de-m365-assistant](agents/de-m365-assistant.md) | companyM365 | zum Ausprobieren, die Videos zeigen DemoGPT: [E-Mails zusammenfassen](https://docs.company-gpt.com/de/tutorials/microsoft-365/postfach-im-chat/), [Angebot prüfen](https://docs.company-gpt.com/de/tutorials/microsoft-365/angebot-pruefen/), [Termin vorbereiten](https://docs.company-gpt.com/de/tutorials/microsoft-365/termin-vorbereiten/) |
 | Muster: Office-Assistent | [de-office-assistant](agents/de-office-assistant.md) | companyFILES | [Dokumente erstellen](https://docs.company-gpt.com/de/company-gpt/addons/companyfiles/dokumente-erstellen/) |
 | Muster: Folien-Assistent | [de-slide-assistant](agents/de-slide-assistant.md) | companyFILES, eine Vorlage `muster-folienmaster` | [Marketing-Bibliothek](https://docs.company-gpt.com/de/company-gpt/addons/companyfiles/marketing-bibliothek/) |
 | Muster: Reise-Assistent | [de-travel-assistant](agents/de-travel-assistant.md) | companyRAG, eine eigene Sammlung | [companyRAG in companyGPT](https://docs.company-gpt.com/de/company-gpt/addons/companyrag/in-companygpt/) |
@@ -30,7 +30,7 @@ The agents shown in the videos and tutorials on [docs.company-gpt.com](https://d
 
 | Agent | File | Needs | Shown in |
 |---|---|---|---|
-| Sample: M365 assistant | [en-m365-assistant](agents/en-m365-assistant.md) | companyM365 | [Summarise emails](https://docs.company-gpt.com/en/tutorials/microsoft-365/postfach-im-chat/), [Check a quote](https://docs.company-gpt.com/en/tutorials/microsoft-365/angebot-pruefen/), [Prepare a meeting](https://docs.company-gpt.com/en/tutorials/microsoft-365/termin-vorbereiten/) |
+| Sample: M365 assistant | [en-m365-assistant](agents/en-m365-assistant.md) | companyM365 | to try out, the videos use DemoGPT: [Summarise emails](https://docs.company-gpt.com/en/tutorials/microsoft-365/postfach-im-chat/), [Check a quote](https://docs.company-gpt.com/en/tutorials/microsoft-365/angebot-pruefen/), [Prepare a meeting](https://docs.company-gpt.com/en/tutorials/microsoft-365/termin-vorbereiten/) |
 | Sample: Office assistant | [en-office-assistant](agents/en-office-assistant.md) | companyFILES | [Create documents](https://docs.company-gpt.com/en/company-gpt/addons/companyfiles/dokumente-erstellen/) |
 | Sample: Slide assistant | [en-slide-assistant](agents/en-slide-assistant.md) | companyFILES, a template `sample-slide-master` | [Marketing library](https://docs.company-gpt.com/en/company-gpt/addons/companyfiles/marketing-bibliothek/) |
 | Sample: Travel assistant | [en-travel-assistant](agents/en-travel-assistant.md) | companyRAG, a collection of your own | [companyRAG in companyGPT](https://docs.company-gpt.com/en/company-gpt/addons/companyrag/in-companygpt/) |
